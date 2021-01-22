@@ -1,5 +1,3 @@
-## Releasing updates
-
 Releases are managed through GitHub Actions, namely Samuelmeuli's [action-electron-builder](https://github.com/samuelmeuli/action-electron-builder). See the [workflows](https://github.com/matterofabstract/nvAux/tree/master/.github/workflows) directory for details.
 
 When you want to create a new release, follow these steps:
