@@ -1,0 +1,1 @@
+This page will lay out what the nvAux omnibar is--a single input to simultaneously search or create notes.
