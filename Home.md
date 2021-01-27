@@ -1,5 +1,6 @@
 
 * [[Releasing Updates]]
+* [[Application State & Persistent data]]
 
 ## Nx Components
 
