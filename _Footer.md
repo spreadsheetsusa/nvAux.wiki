@@ -1,2 +1,2 @@
-Designed & built by Abstractly. The Human Interface Company™  
+Designed & built by Abstractly
 © 02021 Abstractly LLC, All rights reserved.
